@@ -8,7 +8,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <item>
             <title>0.9.1</title>
             <pubDate>Sun, 25 Oct 2026 15:00:23 +0000</pubDate>
-            <link>https://github.com/SlippinDylan/Kairos</link>
+            <link>https://github.com/slippinstudio/Kairos</link>
             <sparkle:version>28</sparkle:version>
             <sparkle:shortVersionString>0.9.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
@@ -32,12 +32,12 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 > 此版本使用 Apple Development 证书签名，未经 Apple 公证。
 
 ]]></description>
-            <enclosure url="https://github.com/SlippinDylan/Kairos/releases/download/v0.9.1/Kairos-0.9.1.dmg" length="5673847" type="application/octet-stream" sparkle:edSignature="sTxh5eEIne0w/uDIB0F+NI4NjIHi6XbG7P9MeBciEJoBFM0T5GyeivseW9vxC710Mx+EA7FCKq/b+DLjsAW5BQ=="/>
+            <enclosure url="https://github.com/slippinstudio/Kairos/releases/download/v0.9.1/Kairos-0.9.1.dmg" length="5673847" type="application/octet-stream" sparkle:edSignature="sTxh5eEIne0w/uDIB0F+NI4NjIHi6XbG7P9MeBciEJoBFM0T5GyeivseW9vxC710Mx+EA7FCKq/b+DLjsAW5BQ=="/>
         </item>
         <item>
             <title>0.9.0</title>
             <pubDate>Sun, 25 Oct 2026 14:27:19 +0000</pubDate>
-            <link>https://github.com/SlippinDylan/Kairos</link>
+            <link>https://github.com/slippinstudio/Kairos</link>
             <sparkle:version>27</sparkle:version>
             <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
@@ -87,12 +87,12 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 > 此版本使用 Apple Development 证书签名，未经 Apple 公证。
 
 ]]></description>
-            <enclosure url="https://github.com/SlippinDylan/Kairos/releases/download/v0.9.0/Kairos-0.9.0.dmg" length="5669764" type="application/octet-stream" sparkle:edSignature="4DIeqYpE57873XTOLw+BVm3l1WLiN8xgolFr1YZ5/2dsVFf1EiOXqgKR/L+LxO6ti+0ZXLLBwJCa2yTMo/R1Bw=="/>
+            <enclosure url="https://github.com/slippinstudio/Kairos/releases/download/v0.9.0/Kairos-0.9.0.dmg" length="5669764" type="application/octet-stream" sparkle:edSignature="4DIeqYpE57873XTOLw+BVm3l1WLiN8xgolFr1YZ5/2dsVFf1EiOXqgKR/L+LxO6ti+0ZXLLBwJCa2yTMo/R1Bw=="/>
         </item>
         <item>
             <title>0.8.1</title>
             <pubDate>Thu, 22 Oct 2026 07:08:06 +0000</pubDate>
-            <link>https://github.com/SlippinDylan/Kairos</link>
+            <link>https://github.com/slippinstudio/Kairos</link>
             <sparkle:version>26</sparkle:version>
             <sparkle:shortVersionString>0.8.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
@@ -117,12 +117,12 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 > 此版本使用 Apple Development 证书签名，未经 Apple 公证。
 
 ]]></description>
-            <enclosure url="https://github.com/SlippinDylan/Kairos/releases/download/v0.8.1/Kairos-0.8.1.dmg" length="5783056" type="application/octet-stream" sparkle:edSignature="dB1c44bZt/OMDEo/IYbLT7kc9A6nXcLFVzu2U5ZJiqaemutqK2lYyFMU+9DoW1fXC0K79riV2EivxU+ePr0WDQ=="/>
+            <enclosure url="https://github.com/slippinstudio/Kairos/releases/download/v0.8.1/Kairos-0.8.1.dmg" length="5783056" type="application/octet-stream" sparkle:edSignature="dB1c44bZt/OMDEo/IYbLT7kc9A6nXcLFVzu2U5ZJiqaemutqK2lYyFMU+9DoW1fXC0K79riV2EivxU+ePr0WDQ=="/>
         </item>
         <item>
             <title>0.3.0</title>
             <pubDate>Thu, 17 Sep 2026 13:59:02 +0000</pubDate>
-            <link>https://github.com/SlippinDylan/Kairos</link>
+            <link>https://github.com/slippinstudio/Kairos</link>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:version>16</sparkle:version>
             <sparkle:shortVersionString>0.3.0-beta.1</sparkle:shortVersionString>
@@ -155,7 +155,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 > 此版本使用 Apple Development 证书签名，未经 Apple 公证。
 
 ]]></description>
-            <enclosure url="https://github.com/SlippinDylan/Kairos/releases/download/v0.3.0-beta.1/Kairos-0.3.0-beta.1.dmg" length="5657660" type="application/octet-stream" sparkle:edSignature="Uhk8Kor+Rkb0SNVbZsF/kgWvIJR924kQZZ2yQCBjgAgiQQR6XswOqWxz6QUsZYQBGc6US89XvmTsVNdK6HyaAw=="/>
+            <enclosure url="https://github.com/slippinstudio/Kairos/releases/download/v0.3.0-beta.1/Kairos-0.3.0-beta.1.dmg" length="5657660" type="application/octet-stream" sparkle:edSignature="Uhk8Kor+Rkb0SNVbZsF/kgWvIJR924kQZZ2yQCBjgAgiQQR6XswOqWxz6QUsZYQBGc6US89XvmTsVNdK6HyaAw=="/>
         </item>
     </channel>
 </rss>

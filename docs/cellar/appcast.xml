@@ -8,7 +8,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <item>
             <title>0.1.0</title>
             <pubDate>Mon, 30 Nov 2026 07:34:34 +0000</pubDate>
-            <link>https://github.com/SlippinDylan/Cellar</link>
+            <link>https://github.com/slippinstudio/Cellar</link>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:version>5</sparkle:version>
             <sparkle:shortVersionString>0.1.0-beta.5</sparkle:shortVersionString>
@@ -40,12 +40,12 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 > 此版本使用 Apple Development 签名，未经 Apple 公证。
 
 ]]></description>
-            <enclosure url="https://github.com/SlippinDylan/Cellar/releases/download/v0.1.0-beta.5/Cellar-0.1.0-beta.5.dmg" length="9650136" type="application/octet-stream" sparkle:edSignature="4iVdk7jIdcZZd3hLT6nu3YNGdyIWOIcvo4wfMwL4gpwUtAMpgoKlQzXae4nGwei08848L2+owPL+/kjlFcmwAQ=="/>
+            <enclosure url="https://github.com/slippinstudio/Cellar/releases/download/v0.1.0-beta.5/Cellar-0.1.0-beta.5.dmg" length="9650136" type="application/octet-stream" sparkle:edSignature="4iVdk7jIdcZZd3hLT6nu3YNGdyIWOIcvo4wfMwL4gpwUtAMpgoKlQzXae4nGwei08848L2+owPL+/kjlFcmwAQ=="/>
         </item>
         <item>
             <title>0.1.0</title>
             <pubDate>Mon, 30 Nov 2026 03:31:55 +0000</pubDate>
-            <link>https://github.com/SlippinDylan/Cellar</link>
+            <link>https://github.com/slippinstudio/Cellar</link>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:version>4</sparkle:version>
             <sparkle:shortVersionString>0.1.0-beta.4</sparkle:shortVersionString>
@@ -80,12 +80,12 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 > 此版本使用 Apple Development 签名，未经 Apple 公证。
 
 ]]></description>
-            <enclosure url="https://github.com/SlippinDylan/Cellar/releases/download/v0.1.0-beta.4/Cellar-0.1.0-beta.4.dmg" length="9595912" type="application/octet-stream" sparkle:edSignature="wf8i09ipDP9d7YnJXE5kmUODcOghfHCZ0ajxQdBrKhCtrWknxA6j7g0TjS2UZueyFNVA+xiPSffaJNXSSFqDAQ=="/>
+            <enclosure url="https://github.com/slippinstudio/Cellar/releases/download/v0.1.0-beta.4/Cellar-0.1.0-beta.4.dmg" length="9595912" type="application/octet-stream" sparkle:edSignature="wf8i09ipDP9d7YnJXE5kmUODcOghfHCZ0ajxQdBrKhCtrWknxA6j7g0TjS2UZueyFNVA+xiPSffaJNXSSFqDAQ=="/>
         </item>
         <item>
             <title>0.1.0</title>
             <pubDate>Fri, 27 Nov 2026 14:33:07 +0000</pubDate>
-            <link>https://github.com/SlippinDylan/Cellar</link>
+            <link>https://github.com/slippinstudio/Cellar</link>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:version>3</sparkle:version>
             <sparkle:shortVersionString>0.1.0-beta.3</sparkle:shortVersionString>
@@ -114,7 +114,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 > 此版本使用 Apple Development 签名，未经 Apple 公证。
 
 ]]></description>
-            <enclosure url="https://github.com/SlippinDylan/Cellar/releases/download/v0.1.0-beta.3/Cellar-0.1.0-beta.3.dmg" length="9085536" type="application/octet-stream" sparkle:edSignature="FqgpE7tykSivyfkR3t+CHzFYnLumiwYJuFlF4xKPRUnxBANSnkhq+NSj1CdNW0uh6k3sFtoXmbWPUFFvWJwFBw=="/>
+            <enclosure url="https://github.com/slippinstudio/Cellar/releases/download/v0.1.0-beta.3/Cellar-0.1.0-beta.3.dmg" length="9085536" type="application/octet-stream" sparkle:edSignature="FqgpE7tykSivyfkR3t+CHzFYnLumiwYJuFlF4xKPRUnxBANSnkhq+NSj1CdNW0uh6k3sFtoXmbWPUFFvWJwFBw=="/>
         </item>
     </channel>
 </rss>

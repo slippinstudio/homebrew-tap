@@ -1,14 +1,14 @@
-# SlippinDylan Homebrew Tap
+# Slippin Studio Homebrew Tap
 
-Homebrew tap for SlippinDylan macOS applications.
+Homebrew tap for Slippin Studio macOS applications.
 
 ## Usage
 
 Trust and add the tap once:
 
 ```bash
-brew tap slippindylan/tap
-brew trust --tap slippindylan/tap
+brew tap slippinstudio/tap
+brew trust --tap slippinstudio/tap
 ```
 
 Install a published application with its cask name:
@@ -21,7 +21,7 @@ brew install --cask alcove@beta
 
 | Application | Cask | Status |
 |---|---|---|
-| Buckle | `buckle` | Available: `brew install --cask slippindylan/tap/buckle` |
+| Buckle | `buckle` | Available: `brew install --cask slippinstudio/tap/buckle` |
 | Alcove | `alcove@beta` | Available |
 | Cellar | `cellar` / `cellar@alpha` / `cellar@beta` | Published by the first matching Sparkle-enabled release |
 | Kairos | `kairos@beta` | Published by the next Sparkle-enabled beta release |
