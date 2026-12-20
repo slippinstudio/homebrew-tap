@@ -8,7 +8,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <item>
             <title>0.6.0</title>
             <pubDate>Fri, 23 Oct 2026 12:34:04 +0000</pubDate>
-            <link>https://github.com/SlippinDylan/Alcove</link>
+            <link>https://github.com/slippinstudio/Alcove</link>
             <sparkle:version>23</sparkle:version>
             <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
@@ -39,12 +39,12 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 > This arm64 build uses an Apple Development signature and is not notarized.
 
 ]]></description>
-            <enclosure url="https://github.com/SlippinDylan/Alcove/releases/download/v0.6.0/Alcove.0.6.0.dmg" length="5035813" type="application/octet-stream" sparkle:edSignature="KR/7bajKpBlsw1ZtY14l6rjY1lzrblmxhXd+CvYho8wlSgmIlhZsumP5fN7FEcDioNJAtcBLKN8XQ4ROSgEXDg=="/>
+            <enclosure url="https://github.com/slippinstudio/Alcove/releases/download/v0.6.0/Alcove.0.6.0.dmg" length="5035813" type="application/octet-stream" sparkle:edSignature="KR/7bajKpBlsw1ZtY14l6rjY1lzrblmxhXd+CvYho8wlSgmIlhZsumP5fN7FEcDioNJAtcBLKN8XQ4ROSgEXDg=="/>
         </item>
         <item>
             <title>0.5.0</title>
             <pubDate>Thu, 08 Oct 2026 02:44:58 +0000</pubDate>
-            <link>https://github.com/SlippinDylan/Alcove</link>
+            <link>https://github.com/slippinstudio/Alcove</link>
             <sparkle:version>22</sparkle:version>
             <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
@@ -66,12 +66,12 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 > This arm64 build uses an Apple Development signature and is not notarized.
 
 ]]></description>
-            <enclosure url="https://github.com/SlippinDylan/Alcove/releases/download/v0.5.0/Alcove.0.5.0.dmg" length="5007455" type="application/octet-stream" sparkle:edSignature="7XvkcCmNbX4T5QiVPERlblPFlTzJgvKHlNvxYbcO8NVPmuaCxRPKWKtuMC0eGNUGxhQFeGP2EIVwKmw6rfl3Cw=="/>
+            <enclosure url="https://github.com/slippinstudio/Alcove/releases/download/v0.5.0/Alcove.0.5.0.dmg" length="5007455" type="application/octet-stream" sparkle:edSignature="7XvkcCmNbX4T5QiVPERlblPFlTzJgvKHlNvxYbcO8NVPmuaCxRPKWKtuMC0eGNUGxhQFeGP2EIVwKmw6rfl3Cw=="/>
         </item>
         <item>
             <title>0.4.0</title>
             <pubDate>Sat, 19 Sep 2026 04:20:51 +0000</pubDate>
-            <link>https://github.com/SlippinDylan/Alcove</link>
+            <link>https://github.com/slippinstudio/Alcove</link>
             <sparkle:version>19</sparkle:version>
             <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
@@ -92,12 +92,12 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 > This arm64 build uses an Apple Development signature and is not notarized.
 
 ]]></description>
-            <enclosure url="https://github.com/SlippinDylan/Alcove/releases/download/v0.4.0/Alcove.0.4.0.dmg" length="5001729" type="application/octet-stream" sparkle:edSignature="guBkWIIEQh8Lua81DHhmiKjs791Rc6b2vOQXt572xeL3ouUhzZgcDtvivAWknYA0PSInm1mzvFwqy1ADEL1DCQ=="/>
+            <enclosure url="https://github.com/slippinstudio/Alcove/releases/download/v0.4.0/Alcove.0.4.0.dmg" length="5001729" type="application/octet-stream" sparkle:edSignature="guBkWIIEQh8Lua81DHhmiKjs791Rc6b2vOQXt572xeL3ouUhzZgcDtvivAWknYA0PSInm1mzvFwqy1ADEL1DCQ=="/>
         </item>
         <item>
             <title>0.2.0</title>
             <pubDate>Thu, 17 Sep 2026 07:07:12 +0000</pubDate>
-            <link>https://github.com/SlippinDylan/Alcove</link>
+            <link>https://github.com/slippinstudio/Alcove</link>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:version>11</sparkle:version>
             <sparkle:shortVersionString>0.2.0-beta.1</sparkle:shortVersionString>
@@ -120,7 +120,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 > This arm64 build uses an Apple Development signature and is not notarized.
 
 ]]></description>
-            <enclosure url="https://github.com/SlippinDylan/Alcove/releases/download/v0.2.0-beta.1/Alcove.0.2.0-beta.1.dmg" length="5001800" type="application/octet-stream" sparkle:edSignature="KdK6gxgxPkMo98KnbHOhdMSwMkYXAaSP9zhzGIcCY14yi6T6dPCxCBjSw1qqtAXX9MheUh+v16ousywobyU0CQ=="/>
+            <enclosure url="https://github.com/slippinstudio/Alcove/releases/download/v0.2.0-beta.1/Alcove.0.2.0-beta.1.dmg" length="5001800" type="application/octet-stream" sparkle:edSignature="KdK6gxgxPkMo98KnbHOhdMSwMkYXAaSP9zhzGIcCY14yi6T6dPCxCBjSw1qqtAXX9MheUh+v16ousywobyU0CQ=="/>
         </item>
     </channel>
 </rss>

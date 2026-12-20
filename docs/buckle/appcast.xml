@@ -8,7 +8,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <item>
             <title>0.4.1</title>
             <pubDate>Tue, 24 Nov 2026 05:59:01 +0000</pubDate>
-            <link>https://github.com/SlippinDylan/Buckle</link>
+            <link>https://github.com/slippinstudio/Buckle</link>
             <sparkle:version>11</sparkle:version>
             <sparkle:shortVersionString>0.4.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
@@ -17,12 +17,12 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ### Changed
 - Limited Finder Sync directory observation to the startup volume (`/`) instead of registering other mounted volumes, so Buckle no longer replaces Finder sidebar icons for external drives, disk images, or network volumes.
 ]]></description>
-            <enclosure url="https://github.com/SlippinDylan/Buckle/releases/download/v0.4.1/Buckle-0.4.1.dmg" length="24253748" type="application/octet-stream" sparkle:edSignature="a2JABhKavPEqLqUeo/wvYhe5oR+9PPNxAXXjGxiHyC/XJE0lPSomWskqJzHt2fPGcvmeTFhpj1swI7xB11P3Ag=="/>
+            <enclosure url="https://github.com/slippinstudio/Buckle/releases/download/v0.4.1/Buckle-0.4.1.dmg" length="24253748" type="application/octet-stream" sparkle:edSignature="a2JABhKavPEqLqUeo/wvYhe5oR+9PPNxAXXjGxiHyC/XJE0lPSomWskqJzHt2fPGcvmeTFhpj1swI7xB11P3Ag=="/>
         </item>
         <item>
             <title>0.4.0</title>
             <pubDate>Mon, 16 Nov 2026 06:09:05 +0000</pubDate>
-            <link>https://github.com/SlippinDylan/Buckle</link>
+            <link>https://github.com/slippinstudio/Buckle</link>
             <sparkle:version>10</sparkle:version>
             <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
@@ -36,12 +36,12 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 - Added matching native color icons for Open in Terminal, Copy Path, Move Items Here, and New Text File in Finder context menus and the menu-bar menu; AirDrop keeps its system icon.
 - Documented how to clear the setup dismissal record when uninstalling so setup appears after reinstalling; normal upgrades preserve it.
 ]]></description>
-            <enclosure url="https://github.com/SlippinDylan/Buckle/releases/download/v0.4.0/Buckle-0.4.0.dmg" length="24264432" type="application/octet-stream" sparkle:edSignature="tNPT34hW7Z0Jz7NdWPz/q3ymLr9zy1mcQ7oB95ys2wB0W7mHPmlA7cLNBYY1XkRTvhzJ6OKxMtJnyfzU68KhDQ=="/>
+            <enclosure url="https://github.com/slippinstudio/Buckle/releases/download/v0.4.0/Buckle-0.4.0.dmg" length="24264432" type="application/octet-stream" sparkle:edSignature="tNPT34hW7Z0Jz7NdWPz/q3ymLr9zy1mcQ7oB95ys2wB0W7mHPmlA7cLNBYY1XkRTvhzJ6OKxMtJnyfzU68KhDQ=="/>
         </item>
         <item>
             <title>0.3.1</title>
             <pubDate>Sun, 15 Nov 2026 14:19:11 +0000</pubDate>
-            <link>https://github.com/SlippinDylan/Buckle</link>
+            <link>https://github.com/slippinstudio/Buckle</link>
             <sparkle:version>9</sparkle:version>
             <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
@@ -51,7 +51,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 - Removed the setup guide reopen button from General settings; first-run setup still appears once.
 - Added spacing above the mouse reset wait description and styled it as secondary text.
 ]]></description>
-            <enclosure url="https://github.com/SlippinDylan/Buckle/releases/download/v0.3.1/Buckle-0.3.1.dmg" length="5303178" type="application/octet-stream" sparkle:edSignature="ZFPlXvrMgcxbQteeLWqSWmHKVMtONETq300AD3MRfPRfEPLrqGnDnJa1iG0VD9GxIX59bqdjhPYifZ0iKJcNBA=="/>
+            <enclosure url="https://github.com/slippinstudio/Buckle/releases/download/v0.3.1/Buckle-0.3.1.dmg" length="5303178" type="application/octet-stream" sparkle:edSignature="ZFPlXvrMgcxbQteeLWqSWmHKVMtONETq300AD3MRfPRfEPLrqGnDnJa1iG0VD9GxIX59bqdjhPYifZ0iKJcNBA=="/>
         </item>
     </channel>
 </rss>

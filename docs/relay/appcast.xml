@@ -8,7 +8,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <item>
             <title>0.10.4</title>
             <pubDate>Sat, 12 Dec 2026 10:53:32 +0000</pubDate>
-            <link>https://github.com/SlippinDylan/Relay</link>
+            <link>https://github.com/slippinstudio/Relay</link>
             <sparkle:version>33</sparkle:version>
             <sparkle:shortVersionString>0.10.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
@@ -29,12 +29,12 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 > 此版本使用 Apple Development 签名，未经 Apple 公证。
 
 ]]></description>
-            <enclosure url="https://github.com/SlippinDylan/Relay/releases/download/v0.10.4/Relay-0.10.4.dmg" length="9595121" type="application/octet-stream" sparkle:edSignature="Mx41pGUJvbgHmZVHRa1LKrEZgTPGTLw4ggqenYfs1LPluxs+G4Gvfr/Di3eEi5hOfRHZOH3bjWqbip+SbXH9CQ=="/>
+            <enclosure url="https://github.com/slippinstudio/Relay/releases/download/v0.10.4/Relay-0.10.4.dmg" length="9595121" type="application/octet-stream" sparkle:edSignature="Mx41pGUJvbgHmZVHRa1LKrEZgTPGTLw4ggqenYfs1LPluxs+G4Gvfr/Di3eEi5hOfRHZOH3bjWqbip+SbXH9CQ=="/>
         </item>
         <item>
             <title>0.10.3</title>
             <pubDate>Wed, 09 Dec 2026 16:16:44 +0000</pubDate>
-            <link>https://github.com/SlippinDylan/Relay</link>
+            <link>https://github.com/slippinstudio/Relay</link>
             <sparkle:version>32</sparkle:version>
             <sparkle:shortVersionString>0.10.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
@@ -59,12 +59,12 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 > 此版本使用 Apple Development 签名，未经 Apple 公证。
 
 ]]></description>
-            <enclosure url="https://github.com/SlippinDylan/Relay/releases/download/v0.10.3/Relay-0.10.3.dmg" length="10379297" type="application/octet-stream" sparkle:edSignature="0TQMaktGu3NgN2bWT1dQB1/GaCS0FXUHsCa7ChqER8IzFgW/aiAXbR9fQ4tjdk+j3uyOqemBejTtIyGCXUGJDg=="/>
+            <enclosure url="https://github.com/slippinstudio/Relay/releases/download/v0.10.3/Relay-0.10.3.dmg" length="10379297" type="application/octet-stream" sparkle:edSignature="0TQMaktGu3NgN2bWT1dQB1/GaCS0FXUHsCa7ChqER8IzFgW/aiAXbR9fQ4tjdk+j3uyOqemBejTtIyGCXUGJDg=="/>
         </item>
         <item>
             <title>0.10.2</title>
             <pubDate>Wed, 09 Dec 2026 13:38:47 +0000</pubDate>
-            <link>https://github.com/SlippinDylan/Relay</link>
+            <link>https://github.com/slippinstudio/Relay</link>
             <sparkle:version>30</sparkle:version>
             <sparkle:shortVersionString>0.10.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
@@ -73,7 +73,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 
 - 切换为常规 Dock 应用（移除右上角菜单栏状态图标），并将顶部菜单栏精简为 `Relay`、`编辑`、`显示`、`窗口` 四个核心菜单。
 - 新增 `⌘Q` / 菜单栏 / Dock 退出确认弹窗，同时兼容系统关机注销、Sparkle 更新重启及开机自启静默隐藏。
-- 更新应用图标与 README 展示图标，修正 Homebrew 安装命令为 `slippindylan/tap/relay`。
+- 更新应用图标与 README 展示图标，修正 Homebrew 安装命令为 `slippinstudio/tap/relay`。
 
 ## 安装
 
@@ -87,7 +87,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 > 此版本使用 Apple Development 签名，未经 Apple 公证。
 
 ]]></description>
-            <enclosure url="https://github.com/SlippinDylan/Relay/releases/download/v0.10.2/Relay-0.10.2.dmg" length="10354757" type="application/octet-stream" sparkle:edSignature="UgIbRAssOFzL0uBq2Sz7NF/sW9Orh4UuX3bOMeQIKNESsqag0t1kn3f+e1D/RgavAySfq7AsbYzWvFMk9xQ0DQ=="/>
+            <enclosure url="https://github.com/slippinstudio/Relay/releases/download/v0.10.2/Relay-0.10.2.dmg" length="10354757" type="application/octet-stream" sparkle:edSignature="UgIbRAssOFzL0uBq2Sz7NF/sW9Orh4UuX3bOMeQIKNESsqag0t1kn3f+e1D/RgavAySfq7AsbYzWvFMk9xQ0DQ=="/>
         </item>
     </channel>
 </rss>
