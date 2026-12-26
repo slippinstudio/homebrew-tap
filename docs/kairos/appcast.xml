@@ -6,6 +6,41 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Kairos</title>
         <item>
+            <title>0.10.0</title>
+            <pubDate>Sat, 26 Dec 2026 04:51:48 +0000</pubDate>
+            <link>https://github.com/slippinstudio/Kairos</link>
+            <sparkle:version>30</sparkle:version>
+            <sparkle:shortVersionString>0.10.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[### 调整
+
+- 菜单栏气泡重构为 `380×580` 紧凑面板，顶部改用原生分段栏切换应用控制、DNS 控制与网络工具，底部精简为无外框设置与退出图标，左右键点击行为统一并去除场景列表嵌套卡片。
+- 设置与关于迁入 Alcove 风格独立窗口（`通用`、`服务`、`数据源`、`系统`、`关于` 5 个 Tab），数据源表单统一为标签在上、输入框在下，全局操作按钮统一为胶囊形 Liquid Glass 并区分主次样式。
+- 场景编辑以及 IP 查询、DNS 测试、IP 质量检测迁入独立窗口（单关闭按钮、透明标题栏、初始态支持 `Esc` 关闭、方案一工业斜纹触发器、全窗流光进度条、自适应缩放，并统一全宽表格与错误/警告提示条）。
+
+### 修复
+
+- GitHub Releases API 增加 ETag 条件缓存、403/429 限流原因解析与结构化日志。
+- 引入应用级 `SceneStore` 统一多窗口场景状态并规范化导入数据。
+- 修复 Mihomo 操作结果被旧结果遮盖、Toast 跨窗重复显示与播报、独立窗口未保存关闭确认与重开尺寸/聚焦问题，并补齐缺失本地化词条。
+
+## 安装
+
+1. 打开 DMG，将 `Kairos.app` 拖到 `Applications`。
+2. 移除下载隔离属性：
+
+   ```bash
+   sudo xattr -rd com.apple.quarantine /Applications/Kairos.app
+   ```
+3. 打开 Kairos，在设置中安装 Helper。
+
+> 此版本使用 Apple Development 证书签名，未经 Apple 公证。
+
+]]></description>
+            <enclosure url="https://github.com/slippinstudio/Kairos/releases/download/v0.10.0/Kairos-0.10.0.dmg" length="5992821" type="application/octet-stream" sparkle:edSignature="0LFLiz/QhwpSW88a4q54v+zsuvFF9j7nn1umlRO9otIPSzqfdrFjkKF2soT4lzR6UNG12placuwwLprqVunbAg=="/>
+        </item>
+        <item>
             <title>0.9.1</title>
             <pubDate>Sun, 25 Oct 2026 15:00:23 +0000</pubDate>
             <link>https://github.com/slippinstudio/Kairos</link>
@@ -90,36 +125,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <enclosure url="https://github.com/slippinstudio/Kairos/releases/download/v0.9.0/Kairos-0.9.0.dmg" length="5669764" type="application/octet-stream" sparkle:edSignature="4DIeqYpE57873XTOLw+BVm3l1WLiN8xgolFr1YZ5/2dsVFf1EiOXqgKR/L+LxO6ti+0ZXLLBwJCa2yTMo/R1Bw=="/>
         </item>
         <item>
-            <title>0.8.1</title>
-            <pubDate>Thu, 22 Oct 2026 07:08:06 +0000</pubDate>
-            <link>https://github.com/slippinstudio/Kairos</link>
-            <sparkle:version>26</sparkle:version>
-            <sparkle:shortVersionString>0.8.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[### 修复
-
-- 修复普通进程无法读取 ARP 表时网关 MAC 显示为空的问题，改由特权 Helper 读取当前网关及对应接口的 MAC。
-- Helper 安装、修复或状态变化后自动刷新网络信息，并避免过期的异步结果覆盖当前网络状态。
-- 修复 Mihomo 内核解压超过 50 MiB 时被截断、导致代码签名失败的问题；完整解压并校验 gzip 的 CRC32 与长度。
-- 修复菜单栏显示请求等待、窗口关闭后重开与前置逻辑，左键复用主窗口，右键选择模块后显示对应页面，保持 Dock 图标隐藏。
-
-## 安装
-
-1. 打开 DMG，将 `Kairos.app` 拖到 `Applications`。
-2. 移除下载隔离属性：
-
-   ```bash
-   sudo xattr -rd com.apple.quarantine /Applications/Kairos.app
-   ```
-3. 打开 Kairos，在设置中安装 Helper。
-
-> 此版本使用 Apple Development 证书签名，未经 Apple 公证。
-
-]]></description>
-            <enclosure url="https://github.com/slippinstudio/Kairos/releases/download/v0.8.1/Kairos-0.8.1.dmg" length="5783056" type="application/octet-stream" sparkle:edSignature="dB1c44bZt/OMDEo/IYbLT7kc9A6nXcLFVzu2U5ZJiqaemutqK2lYyFMU+9DoW1fXC0K79riV2EivxU+ePr0WDQ=="/>
-        </item>
-        <item>
             <title>0.3.0</title>
             <pubDate>Thu, 17 Sep 2026 13:59:02 +0000</pubDate>
             <link>https://github.com/slippinstudio/Kairos</link>
@@ -160,6 +165,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: jn9cq0pK+87SPuGvx/4Q2Qb1OCY+j05LwAAHsAtAqOf/y8rzdNVehZyx/kJTtcCc4L6D44qOzhGsGCxvClhdAQ==
-length: 9596
+edSignature: ykBjOIK5ToW+ypGPMATHjIinJVF+Mg5+IzFozUvv9rfq7+01sTtGt7Y3herj9Izk9CgFMvyODwdsjRTvI866BA==
+length: 10177
 -->

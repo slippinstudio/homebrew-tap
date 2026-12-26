@@ -1,6 +1,6 @@
 cask "kairos" do
-  version "0.9.1"
-  sha256 "0f0063ef3ceb4f7cc18bc00fe0be20e55bbcf3d5fd0f806ae5f94cd55935d8da"
+  version "0.10.0"
+  sha256 "281777bc3070beb07aca37bd47dbf343f313e0023cea9c94a7898b69a58f15f3"
 
   url "https://github.com/slippinstudio/Kairos/releases/download/v#{version}/Kairos-#{version}.dmg"
   name "Kairos"
