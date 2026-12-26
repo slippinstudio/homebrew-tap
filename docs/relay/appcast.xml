@@ -1,0 +1,36 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Relay</title>
+        <item>
+            <title>0.10.5</title>
+            <pubDate>Sat, 26 Dec 2026 19:42:39 +0000</pubDate>
+            <link>https://github.com/slippinstudio/Relay</link>
+            <sparkle:version>36</sparkle:version>
+            <sparkle:shortVersionString>0.10.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[### 调整
+
+- 将发布、更新源和分发元数据全面迁移至 `slippinstudio` 组织，并重新生成签名后的更新清单。
+
+## 安装
+
+1. 打开 DMG，将 `Relay.app` 拖到 `Applications`。
+2. 移除下载隔离属性：
+
+   ```bash
+   sudo xattr -rd com.apple.quarantine /Applications/Relay.app
+   ```
+
+> 此版本使用 Apple Development 签名，未经 Apple 公证。
+
+]]></description>
+            <enclosure url="https://github.com/slippinstudio/Relay/releases/download/v0.10.5/Relay-0.10.5.dmg" length="9595101" type="application/octet-stream" sparkle:edSignature="X3LPp4qz9LbpnQBF9zKsTJu8etWaRz+FZS+wZW59oJTq05cVVBBplerIQBLfkn69OfZa5XxhR+/oqWNlXmd+CA=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: BhAUFxQXPjWxJ9rKZH1YNLfOZhI452OTZcSrjCJEsAJnkgYihRvuDYoNodeYkZwhRu0QBejzU6XQgC57C38SDg==
+length: 1652
+-->
