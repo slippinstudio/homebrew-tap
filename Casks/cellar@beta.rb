@@ -1,6 +1,6 @@
 cask "cellar@beta" do
-  version "0.1.0-beta.5"
-  sha256 "6c1c4903b874b4b0774204957c86b13d4bac53e04d6d4e9d93b815e508b31663"
+  version "0.1.0-beta.6"
+  sha256 "372b74a45a625fd219fd0760065d3d0d6ab64c2509f2068b55a3b96f57e193ca"
 
   url "https://github.com/slippinstudio/Cellar/releases/download/v#{version}/Cellar-#{version}.dmg"
   name "Cellar"
