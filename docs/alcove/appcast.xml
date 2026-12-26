@@ -1,0 +1,45 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Alcove</title>
+        <item>
+            <title>0.7.0</title>
+            <pubDate>Sat, 26 Dec 2026 17:59:12 +0000</pubDate>
+            <link>https://github.com/slippinstudio/Alcove</link>
+            <sparkle:version>29</sparkle:version>
+            <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[### Added
+
+- 支持将面板折叠为 40pt 标题栏并自动进行手风琴联动重排，折叠状态持久化保存并随布局备份导入导出。
+
+### Changed
+
+- 重新设计面板表面材质、低饱和度配色与默认外观，并改用原生 macOS 窗口阴影。
+- 内部持久化格式升级至 v13、公开布局备份格式升级至 v3（包含折叠状态，兼容读取 v2 备份）。
+
+### Fixed
+
+- 修复 Quick Look 清理与创建覆盖层失焦取消、FSEvents 回调上下文与损坏符号链接冲突检测、布局恢复时拒绝未挂载外置卷路径、主屏布局边缘间距与溢出槽位搜索、内联重命名后焦点恢复、异步重启与设置刷新，以及发布流程脚本的多项稳定性问题。
+
+## Installation
+
+1. Open the DMG and drag `Alcove.app` to `Applications`.
+2. Remove the download quarantine attribute:
+
+   ```bash
+   sudo xattr -rd com.apple.quarantine /Applications/Alcove.app
+   ```
+
+> This arm64 build uses an Apple Development signature and is not notarized.
+
+]]></description>
+            <enclosure url="https://github.com/slippinstudio/Alcove/releases/download/v0.7.0/Alcove.0.7.0.dmg" length="5132509" type="application/octet-stream" sparkle:edSignature="45UjS+43vW3XC3edQvWQHnIcT4JV22t45RzzAp1gS8C5ma9MGFGu+d5gohvYe9jCDf0OrgsPlJgakIumSqQ7Bw=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: yzlCYevJS0UMzoTn8YHjFthUXYAFkaGN5jdJo2oIzhe5pHkt6Yb9iQoF1gdu6MOqaaE9hmE7WRn1ClmQpC+yCQ==
+length: 2290
+-->

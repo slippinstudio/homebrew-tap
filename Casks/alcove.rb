@@ -1,6 +1,6 @@
 cask "alcove" do
-  version "0.6.0"
-  sha256 "4dbe2caaaf5893e7dfc7de7f6b6841e4408e98c9cc17821c1c44bb8c59a745ff"
+  version "0.7.0"
+  sha256 "df62985e61b19d799ca5241460333fa5f47e4271de6ef068b56ece7b32dbd6ad"
 
   url "https://github.com/slippinstudio/Alcove/releases/download/v#{version}/Alcove.#{version}.dmg"
   name "Alcove"
