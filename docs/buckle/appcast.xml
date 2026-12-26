@@ -6,6 +6,28 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Buckle</title>
         <item>
+            <title>0.4.2</title>
+            <pubDate>Sat, 26 Dec 2026 16:59:34 +0000</pubDate>
+            <link>https://github.com/slippinstudio/Buckle</link>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>0.4.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## [0.4.2] - 2026-12-27
+
+### Changed
+- Replaced the custom Finder action icons for Open in Terminal, Copy Path, Move Items Here, and New Text File with native SF Symbols on colored rounded-rectangle badges; AirDrop continues using the system icon.
+- Updated the idle menu-bar icon to a cleaner Lucide puzzle template glyph.
+
+### Fixed
+- Prevented a missing or unreadable move-signing key from disabling other Finder context-menu actions.
+- Reused matching non-collapsed Finder windows when moving items, unminimized selected targets, and guarded against malformed shortcut preference values.
+- Prevented missed macOS AirDrop sharing callbacks from permanently blocking subsequent AirDrop requests.
+- Limited Dock middle-click edge sampling to the active Dock orientation and refreshed it dynamically when the Dock moves.
+- Atomically pruned expired entries from the New Text File replay journal using a dedicated lock file while keeping damaged journals fail-closed.
+]]></description>
+            <enclosure url="https://github.com/slippinstudio/Buckle/releases/download/v0.4.2/Buckle-0.4.2.dmg" length="5553881" type="application/octet-stream" sparkle:edSignature="CCsZ8Rjw7a65/oubWAwX0oPTSeiFAGN1ScK75lQXqJEenZQS1m0n19B3g65b5oJk6IQQkcSIVAGHo7vc4D44AA=="/>
+        </item>
+        <item>
             <title>0.4.1</title>
             <pubDate>Tue, 24 Nov 2026 05:59:01 +0000</pubDate>
             <link>https://github.com/SlippinDylan/Buckle</link>
@@ -38,24 +60,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/SlippinDylan/Buckle/releases/download/v0.4.0/Buckle-0.4.0.dmg" length="24264432" type="application/octet-stream" sparkle:edSignature="tNPT34hW7Z0Jz7NdWPz/q3ymLr9zy1mcQ7oB95ys2wB0W7mHPmlA7cLNBYY1XkRTvhzJ6OKxMtJnyfzU68KhDQ=="/>
         </item>
-        <item>
-            <title>0.3.1</title>
-            <pubDate>Sun, 15 Nov 2026 14:19:11 +0000</pubDate>
-            <link>https://github.com/SlippinDylan/Buckle</link>
-            <sparkle:version>9</sparkle:version>
-            <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## [0.3.1] - 2026-11-15
-
-### Changed
-- Removed the setup guide reopen button from General settings; first-run setup still appears once.
-- Added spacing above the mouse reset wait description and styled it as secondary text.
-]]></description>
-            <enclosure url="https://github.com/SlippinDylan/Buckle/releases/download/v0.3.1/Buckle-0.3.1.dmg" length="5303178" type="application/octet-stream" sparkle:edSignature="ZFPlXvrMgcxbQteeLWqSWmHKVMtONETq300AD3MRfPRfEPLrqGnDnJa1iG0VD9GxIX59bqdjhPYifZ0iKJcNBA=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: RnJA8sQ3Ue4qAjk5P2aF3p5i7UnHQk7iAwniFO7/N5ItbR+NvWg05ohDLcEz2mzr04h8m+jmXJmshiZL39azCg==
-length: 4006
+edSignature: KOXPBB0KHg9034E0pCEi6xrpnpJ7duvlxlP5SiimKSb0Wb4j+wBK7ZEISzOPr5+uMNBzG3bclTvAnCi2nJHVBQ==
+length: 4752
 -->
