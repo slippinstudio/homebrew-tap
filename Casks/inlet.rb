@@ -1,6 +1,6 @@
 cask "inlet" do
-  version "0.11.0"
-  sha256 "2f45771648d55a6cc815af586fcc1bf578e9f29e0a2dff6b595dba2c3336bf9e"
+  version "0.11.1"
+  sha256 "7b421fbdb5b080ee699e02a347c9894ba4b351001aa34551fbf6a485bd7888d6"
 
   url "https://github.com/slippinstudio/Inlet/releases/download/v#{version}/Inlet-#{version}.dmg"
   name "Inlet"
