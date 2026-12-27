@@ -1,6 +1,6 @@
 cask "buckle" do
-  version "0.4.2"
-  sha256 "dff5b6a17f1e310d858e5078f32d866c0f02b22355ce62a044284e0917e19655"
+  version "0.4.3"
+  sha256 "6794166cfa3bf83f1047fc75c44e0294368c9ee87c147851b4f2fe2d481aea7d"
 
   url "https://github.com/slippinstudio/Buckle/releases/download/v#{version}/Buckle-#{version}.dmg"
   name "Buckle"

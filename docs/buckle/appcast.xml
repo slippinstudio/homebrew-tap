@@ -1,8 +1,33 @@
-<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Buckle</title>
+        <item>
+            <title>0.4.3</title>
+            <pubDate>Sun, 27 Dec 2026 11:09:29 +0000</pubDate>
+            <link>https://github.com/slippinstudio/Buckle</link>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>0.4.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## [0.4.3] - 2026-12-27
+
+### Improved
+- Replaced the automatic update check toggle with a frequency dropdown (On Launch, Daily, Weekly, Monthly, Never; defaulting to Weekly) and a separate Automatically Install Updates switch (default off) with bidirectional Sparkle sync.
+- Unified the settings window (`Buckle Settings` title, `18pt` toolbar icons, `.mini` switches, native rounded-rectangle prominent buttons, and adaptive content height with cross-screen bounds clamping).
+- Unified the About page layout (`112×112` icon, `30pt` title, version badge, native check-for-updates button, and bottom-anchored dynamic `2024-<year>` copyright).
+- Replaced the mouse reset wait stepper with a preset seconds dropdown (0, 1, 2, 3, 5, 10, 15, 30, 60 s) while preserving any existing custom integer value.
+- Removed the duplicate Dock middle-click switch from General settings (it stays in the menu bar, opening Settings → Permissions when required access is missing).
+- Refined Settings card layout with inline secondary subtitles, consistent padding and semantic colors for in-card notices, vertical action layout for narrow windows, and `.mini` switches.
+
+### Fixed
+- Kept the Launch at Login switch interactive when macOS reports `.notFound` (no BTM record yet after a fresh install, reinstall, or ad-hoc rebuild) so users can register instead of seeing an unavailable error.
+- Guarded update preference handlers against termination and skipped redundant layout/height recalculations when the settings window is hidden or re-presented.
+]]></description>
+            <enclosure url="https://github.com/slippinstudio/Buckle/releases/download/v0.4.3/Buckle-0.4.3.dmg" length="5582720" type="application/octet-stream" sparkle:edSignature="FO0iPm4EdnoSlTBQQQy5hUFNi6fqoHLfV+leR766CMVK5LdVHeioxlpg28cwiHoMvjvu0vAUjset73NcM6FMAg=="/>
+        </item>
         <item>
             <title>0.4.2</title>
             <pubDate>Sat, 26 Dec 2026 17:21:28 +0000</pubDate>
@@ -23,10 +48,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 - Limited Dock middle-click edge sampling to the active Dock orientation and refreshed it dynamically when the Dock moves.
 - Atomically pruned expired entries from the New Text File replay journal using a dedicated lock file while keeping damaged journals fail-closed.
 ]]></description>
-            <enclosure url="https://github.com/slippinstudio/Buckle/releases/download/v0.4.2/Buckle-0.4.2.dmg" length="5553881" type="application/octet-stream" sparkle:edSignature="CCsZ8Rjw7a65/oubWAwX0oPTSeiFAGN1ScK75lQXqJEenZQS1m0n19B3g65b5oJk6IQQkcSIVAGHo7vc4D44AA=="></enclosure>
+            <enclosure url="https://github.com/slippinstudio/Buckle/releases/download/v0.4.2/Buckle-0.4.2.dmg" length="5553881" type="application/octet-stream" sparkle:edSignature="CCsZ8Rjw7a65/oubWAwX0oPTSeiFAGN1ScK75lQXqJEenZQS1m0n19B3g65b5oJk6IQQkcSIVAGHo7vc4D44AA=="/>
         </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: l9kgOwMH5FBBzVxh8TZ72/v7vngeVr6Vo2XtClV4ocZBhAgtphLEaYgYK4msHAY/3AL7BBQkO9dEkp3DElLYBg==
-length: 2151
+</rss>
+<!-- sparkle-signatures:
+edSignature: z4H/5O9VQkjKmY/wBIj04W8sRfHcrJpcfvwFgiphRi7agIdWgABrIhDJGs0YlpSpu2jQPmJOlOnA+K0QG+bvBA==
+length: 4425
 -->
