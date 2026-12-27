@@ -1,0 +1,37 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Palmos</title>
+        <item>
+            <title>0.5.1</title>
+            <pubDate>Sun, 27 Dec 2026 00:43:01 +0000</pubDate>
+            <link>https://github.com/slippinstudio/Palmos</link>
+            <sparkle:version>43</sparkle:version>
+            <sparkle:shortVersionString>0.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### Changed
+
+- Migrated release, update feed, and distribution metadata to the `slippinstudio` organization and re-enabled release packaging.
+
+## 安装
+
+1. 打开 DMG，将 `Palmos.app` 拖到 `Applications`。
+2. 移除下载隔离属性：
+
+   ```bash
+   sudo xattr -rd com.apple.quarantine /Applications/Palmos.app
+   ```
+
+> 此版本仅支持 Apple Silicon（arm64）。Intel Mac 无法运行；如旧版本曾安装 SMART Helper，请先按 README 的卸载说明清理。
+
+> 此版本使用 Apple Development 证书签名，未经过 Apple 公证。需要时可在设置中安装 SMART Helper。
+
+]]></description>
+            <enclosure url="https://github.com/slippinstudio/Palmos/releases/download/v0.5.1/Palmos-v0.5.1.dmg" length="7075545" type="application/octet-stream" sparkle:edSignature="i0+IjxkKxFdttrn+i1sANLEIuHC6zFgXXxHnRRSYL+4qsIV6vmIdxNOhbeThwFMx0vvcWHg1n7xV5yZmwhGQDA=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: 4VE6Qt2V/S7sbL1Ptb82LqLMuWnob6vgUOI2kMuypKsTjsgUsc8gv+lYJfN2wI9khpTbGmZfkk/Wg1lntrTHBA==
+length: 1789
+-->
