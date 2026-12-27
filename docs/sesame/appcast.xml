@@ -1,8 +1,40 @@
-<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Sesame</title>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Sun, 27 Dec 2026 10:33:11 +0000</pubDate>
+            <link>https://github.com/slippinstudio/Sesame</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>0.1.0-beta.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### Changed
+- Unified the settings window (`Sesame Settings` title, `420pt` width with adaptive content height and cross-screen bounds clamping, `18pt` toolbar icons, `.mini` switches including onboarding, and native rounded-rectangle buttons).
+- Replaced the automatic update toggles with a check frequency dropdown (On Launch, Daily, Weekly, Monthly, Never; default Weekly) and a separate Automatically Install Updates switch (default off) with bidirectional Sparkle sync and post-onboarding launch checks.
+- Unified the About page layout (`112×112` icon, `30pt` title, version badge, native check-for-updates button, and bottom-anchored dynamic `2024-<year>` copyright).
+
+### Fixed
+- Restart the Messages watcher immediately when Full Disk Access is granted and add a WAL stat watchdog.
+
+## Installation
+
+1. Open the DMG and drag `Sesame.app` to `Applications`.
+2. Remove the download quarantine attribute if Gatekeeper blocks first launch:
+
+   ```bash
+   sudo xattr -rd com.apple.quarantine /Applications/Sesame.app
+   ```
+
+> This Universal (arm64 + x86_64) build uses an Apple Development signature and is not notarized.
+
+]]></description>
+            <enclosure url="https://github.com/slippinstudio/Sesame/releases/download/v0.1.0-beta.2/Sesame.0.1.0-beta.2.dmg" length="4867987" type="application/octet-stream" sparkle:edSignature="fa79lIx0LyAaenubujY9rqiGIGP6/pncfVs4FPf1uKdkN5VC4mSCzNZua1iUTUbGsLlccDW/5136V2UykYGqCA=="/>
+        </item>
         <item>
             <title>0.1.0</title>
             <pubDate>Sat, 26 Dec 2026 18:19:04 +0000</pubDate>
@@ -38,10 +70,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 > This Universal (arm64 + x86_64) build uses an Apple Development signature and is not notarized.
 
 ]]></description>
-            <enclosure url="https://github.com/slippinstudio/Sesame/releases/download/v0.1.0-beta.1/Sesame.0.1.0-beta.1.dmg" length="4795243" type="application/octet-stream" sparkle:edSignature="L+Zxt9bPEx+GbTf5NnRNkAeGI7ZQxAvKDGvxE2Radv0HmXZDkndV7c9QOtO7zeYlPfvkLQet8IaMX+4waNCPDw=="></enclosure>
+            <enclosure url="https://github.com/slippinstudio/Sesame/releases/download/v0.1.0-beta.1/Sesame.0.1.0-beta.1.dmg" length="4795243" type="application/octet-stream" sparkle:edSignature="L+Zxt9bPEx+GbTf5NnRNkAeGI7ZQxAvKDGvxE2Radv0HmXZDkndV7c9QOtO7zeYlPfvkLQet8IaMX+4waNCPDw=="/>
         </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: j111pW7vSL9nyHqlJPSEdKJZLJyAxfVc+HiLxdCv/AiRMfCnY/V9PvL/crIVuuWt31gnrj1chumxloTKdnW7Ag==
-length: 3229
+</rss>
+<!-- sparkle-signatures:
+edSignature: CsQypXrM/cmecrIPQ6RMwNVCsgacv4KD1S17VF7GFlc4D8F8irTuKXbEBjjOBzLABLvxKUpDSXxS0JMsbq9vCw==
+length: 5167
 -->
