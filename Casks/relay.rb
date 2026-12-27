@@ -1,6 +1,6 @@
 cask "relay" do
-  version "0.10.5"
-  sha256 "330cdac59cfc12db1c611342d021e3a31ddd084e19c6849fad1fee503540986b"
+  version "0.10.6"
+  sha256 "f51dbd2df9bb767d72390b0acbd0d1a557c61ccf7c4b6ba17a5ee56a4352247e"
 
   url "https://github.com/slippinstudio/Relay/releases/download/v#{version}/Relay-#{version}.dmg"
   name "Relay"

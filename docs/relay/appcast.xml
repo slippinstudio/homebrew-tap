@@ -1,8 +1,42 @@
-<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Relay</title>
+        <item>
+            <title>0.10.6</title>
+            <pubDate>Sun, 27 Dec 2026 10:40:59 +0000</pubDate>
+            <link>https://github.com/slippinstudio/Relay</link>
+            <sparkle:version>38</sparkle:version>
+            <sparkle:shortVersionString>0.10.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[### 新增
+
+- 新增终端依赖恢复横幅，支持检测 `pnpm` 非 TTY 中止并一键强制重装依赖。
+
+### 调整
+
+- 将设置窗口迁移为原生 AppKit 偏好设置窗口（`Relay 设置` 标题、`400pt` 宽度与自适应高度及跨屏边界钳制、`18pt` 工具栏图标、`.mini` 开关及原生圆角矩形按钮样式），并将“数据与备份”和“日志”拆分为独立页签（通用 / 数据与备份 / 日志 / 关于）。
+- 将通用设置中的更新选项统一为检查频率下拉菜单（启动时 / 每日一次 / 每周一次 / 每月一次 / 从不，默认每周一次）与独立的「自动安装更新」开关（默认关闭），并与 Sparkle 保持双向状态同步（移除旧的「运行时静默」选项）。
+- 统一「关于」页面排版（`112×112` 应用图标、`30pt` 标题、版本胶囊、原生检查更新按钮及贴底的动态年份版权文案），并清理已废弃的本地化键。
+
+## 安装
+
+1. 打开 DMG，将 `Relay.app` 拖到 `Applications`。
+2. 移除下载隔离属性：
+
+   ```bash
+   sudo xattr -rd com.apple.quarantine /Applications/Relay.app
+   ```
+
+> 此版本使用 Apple Development 签名，未经 Apple 公证。
+
+]]></description>
+            <enclosure url="https://github.com/slippinstudio/Relay/releases/download/v0.10.6/Relay-0.10.6.dmg" length="9674362" type="application/octet-stream" sparkle:edSignature="6gu2KRfgxGu2U2pUcxkRFdlNAGWPGFZw+3TkcLpC3+maCaofW2bV0Ro1BSrEASttM/RHheYoBK2hP+M8ltUDAQ=="/>
+        </item>
         <item>
             <title>0.10.5</title>
             <pubDate>Sat, 26 Dec 2026 19:42:39 +0000</pubDate>
@@ -27,10 +61,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 > 此版本使用 Apple Development 签名，未经 Apple 公证。
 
 ]]></description>
-            <enclosure url="https://github.com/slippinstudio/Relay/releases/download/v0.10.5/Relay-0.10.5.dmg" length="9595101" type="application/octet-stream" sparkle:edSignature="X3LPp4qz9LbpnQBF9zKsTJu8etWaRz+FZS+wZW59oJTq05cVVBBplerIQBLfkn69OfZa5XxhR+/oqWNlXmd+CA=="></enclosure>
+            <enclosure url="https://github.com/slippinstudio/Relay/releases/download/v0.10.5/Relay-0.10.5.dmg" length="9595101" type="application/octet-stream" sparkle:edSignature="X3LPp4qz9LbpnQBF9zKsTJu8etWaRz+FZS+wZW59oJTq05cVVBBplerIQBLfkn69OfZa5XxhR+/oqWNlXmd+CA=="/>
         </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: BhAUFxQXPjWxJ9rKZH1YNLfOZhI452OTZcSrjCJEsAJnkgYihRvuDYoNodeYkZwhRu0QBejzU6XQgC57C38SDg==
-length: 1652
+</rss>
+<!-- sparkle-signatures:
+edSignature: xUe55N6MdGmWV9h0oZhI9nglVSMqJvXbsvDbNoQ6/LgNXhV+cZ3jpV3W5NA5nf+5hkOXkE5N5vLcLpgABmGXCQ==
+length: 3685
 -->
