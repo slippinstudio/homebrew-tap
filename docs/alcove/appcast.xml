@@ -1,8 +1,38 @@
-<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Alcove</title>
+        <item>
+            <title>0.7.1</title>
+            <pubDate>Sun, 27 Dec 2026 10:41:44 +0000</pubDate>
+            <link>https://github.com/slippinstudio/Alcove</link>
+            <sparkle:version>32</sparkle:version>
+            <sparkle:shortVersionString>0.7.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[### Changed
+
+- 统一设置窗口与面板设置窗口标题（`Alcove 设置` / `Alcove 面板设置`）、`18pt` 工具栏图标、`.mini` 开关及原生圆角矩形按钮样式，并按内容自适应高度（最小 `450pt`，支持跨屏与边界钳制）。
+- 通用设置中的更新选项统一为检查频率下拉菜单（启动时 / 每日一次 / 每周一次 / 每月一次 / 从不，默认每周一次）与独立的「自动安装更新」开关（默认关闭），并与 Sparkle 保持双向状态同步。
+- 统一「关于」页面排版（`112×112` 应用图标、`30pt` 标题、版本胶囊、原生检查更新按钮及贴底的动态年份版权文案）。
+
+## Installation
+
+1. Open the DMG and drag `Alcove.app` to `Applications`.
+2. Remove the download quarantine attribute:
+
+   ```bash
+   sudo xattr -rd com.apple.quarantine /Applications/Alcove.app
+   ```
+
+> This arm64 build uses an Apple Development signature and is not notarized.
+
+]]></description>
+            <enclosure url="https://github.com/slippinstudio/Alcove/releases/download/v0.7.1/Alcove.0.7.1.dmg" length="5142455" type="application/octet-stream" sparkle:edSignature="J+Gm+XRpUS3ta06wWF1MyQZ2atVyJwGJv2iKO1QZYG2FICKKjgIiR5dwqNoT7MeOI0ZC54QGHlp7WMkXjMHzCw=="/>
+        </item>
         <item>
             <title>0.7.0</title>
             <pubDate>Sat, 26 Dec 2026 17:59:12 +0000</pubDate>
@@ -36,10 +66,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 > This arm64 build uses an Apple Development signature and is not notarized.
 
 ]]></description>
-            <enclosure url="https://github.com/slippinstudio/Alcove/releases/download/v0.7.0/Alcove.0.7.0.dmg" length="5132509" type="application/octet-stream" sparkle:edSignature="45UjS+43vW3XC3edQvWQHnIcT4JV22t45RzzAp1gS8C5ma9MGFGu+d5gohvYe9jCDf0OrgsPlJgakIumSqQ7Bw=="></enclosure>
+            <enclosure url="https://github.com/slippinstudio/Alcove/releases/download/v0.7.0/Alcove.0.7.0.dmg" length="5132509" type="application/octet-stream" sparkle:edSignature="45UjS+43vW3XC3edQvWQHnIcT4JV22t45RzzAp1gS8C5ma9MGFGu+d5gohvYe9jCDf0OrgsPlJgakIumSqQ7Bw=="/>
         </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: yzlCYevJS0UMzoTn8YHjFthUXYAFkaGN5jdJo2oIzhe5pHkt6Yb9iQoF1gdu6MOqaaE9hmE7WRn1ClmQpC+yCQ==
-length: 2290
+</rss>
+<!-- sparkle-signatures:
+edSignature: EINKKAAsh61XYtten5RAFMdJEObRqLf68M9FwnipaHowLh4BK0GkjbxfB7fiDyc+r1F+p/JbmbYQgFLCPX6zDw==
+length: 4073
 -->
