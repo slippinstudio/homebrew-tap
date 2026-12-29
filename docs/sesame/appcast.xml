@@ -7,6 +7,35 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Sesame</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Tue, 29 Dec 2026 13:11:42 +0000</pubDate>
+            <link>https://github.com/slippinstudio/Sesame</link>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### Changed
+- Migrated permission guidance and first-run onboarding to `GrantKit 1.0.4` and `OnboardKit 1.0.3`.
+- Aligned macOS 27.3+ Accessibility checks with `GrantKit`'s all-applications scope across `PermissionManager` and `FloatingCodePanelController`, and aligned Full Disk Access detection with system `TCC.db`.
+- Updated the 8-language onboarding permissions copy to version-neutral System Settings wording and hid update preference controls when the updater is not configured.
+
+### Removed
+- Removed unused legacy System Settings redirect methods from `PermissionManager`.
+
+## Installation
+
+1. Open the DMG and drag `Sesame.app` to `Applications`.
+2. Remove the download quarantine attribute if Gatekeeper blocks first launch:
+
+   ```bash
+   sudo xattr -rd com.apple.quarantine /Applications/Sesame.app
+   ```
+
+> This Universal (arm64 + x86_64) build uses an Apple Development signature and is not notarized.
+
+]]></description>
+            <enclosure url="https://github.com/slippinstudio/Sesame/releases/download/v0.1.0/Sesame.0.1.0.dmg" length="6731639" type="application/octet-stream" sparkle:edSignature="e4dbrRjoc+J3zGdX8aB28bcFkVN/E8aEbQQOKw6ot46AwPV+vDzcZkoE6xZPKHXfPP9nG/NItJnlrTqb4Q8wDA=="/>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Sun, 27 Dec 2026 10:33:11 +0000</pubDate>
             <link>https://github.com/slippinstudio/Sesame</link>
             <sparkle:channel>beta</sparkle:channel>
@@ -35,46 +64,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/slippinstudio/Sesame/releases/download/v0.1.0-beta.2/Sesame.0.1.0-beta.2.dmg" length="4867987" type="application/octet-stream" sparkle:edSignature="fa79lIx0LyAaenubujY9rqiGIGP6/pncfVs4FPf1uKdkN5VC4mSCzNZua1iUTUbGsLlccDW/5136V2UykYGqCA=="/>
         </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Sat, 26 Dec 2026 18:19:04 +0000</pubDate>
-            <link>https://github.com/slippinstudio/Sesame</link>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>1</sparkle:version>
-            <sparkle:shortVersionString>0.1.0-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[### Added
-- Native Swift 6 menu-bar application targeting macOS 14.0 through macOS 27 (Universal `arm64` + `x86_64`).
-- Event-driven `FSEvents` monitoring for Messages (`chat.db`, `chat.db-wal`, `chat.db-shm`) and Apple Mail (with custom mail folder support and directory rescanning).
-- In-process read-only SQLite3 reader with `attributedBody` decoding (`streamtyped` and keyed archive).
-- Improved verification code extraction masking URLs, emails, dates, phone numbers, and long numeric IDs before keyword distance matching, plus bounded multipart email parsing.
-- Safari-style native popover floating panel (`NSVisualEffectView` `.popover` material with dynamic caret edge) supporting multiple displays and fullscreen Spaces.
-- Compact Alcove-style settings window with 6 tabs: General (launch at login, language, automatic updates), Automation (sources, copy/paste/direct-input/restore/enter, floating panel), Rules (inline keyword editor, multiline regex editor, filters, live tester), Permissions (PermissionFlow guided onboarding), History, and About.
-- Eight-language localization (`en`, `zh-Hans`, `zh-Hant`, `ja`, `ko`, `de`, `fr`, `es`).
-- Sparkle 2.10.0 signed auto-updater integration with `beta`/`alpha`/`stable` channel support.
-- Automated CI, code-signed Release, DMG (`dmgbuild`), and Homebrew tap / appcast workflows.
-
-### Security
-- Skips concealed, transient, and auto-generated clipboard items when snapshotting so passwords and OTP codes are never restored without privacy markers.
-- Avoids setting `NSStatusItem.button?.toolTip` so macOS never leaves an orphaned floating tooltip near the center of the screen.
-
-## Installation
-
-1. Open the DMG and drag `Sesame.app` to `Applications`.
-2. Remove the download quarantine attribute if Gatekeeper blocks first launch:
-
-   ```bash
-   sudo xattr -rd com.apple.quarantine /Applications/Sesame.app
-   ```
-
-> This Universal (arm64 + x86_64) build uses an Apple Development signature and is not notarized.
-
-]]></description>
-            <enclosure url="https://github.com/slippinstudio/Sesame/releases/download/v0.1.0-beta.1/Sesame.0.1.0-beta.1.dmg" length="4795243" type="application/octet-stream" sparkle:edSignature="L+Zxt9bPEx+GbTf5NnRNkAeGI7ZQxAvKDGvxE2Radv0HmXZDkndV7c9QOtO7zeYlPfvkLQet8IaMX+4waNCPDw=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: CsQypXrM/cmecrIPQ6RMwNVCsgacv4KD1S17VF7GFlc4D8F8irTuKXbEBjjOBzLABLvxKUpDSXxS0JMsbq9vCw==
-length: 5167
+edSignature: bUEe1GkBb1iccQZBTvsbfjmgQ2WHpiiKI+R3dcdZNwfnhIDm+PjlkjFHVSHRK1IqIZIjnS1ZHrbyGZnrvyR+CQ==
+length: 4040
 -->
