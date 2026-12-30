@@ -6,6 +6,44 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Palmos</title>
         <item>
+            <title>0.6.0</title>
+            <pubDate>Wed, 30 Dec 2026 11:04:09 +0000</pubDate>
+            <link>https://github.com/slippinstudio/Palmos</link>
+            <sparkle:version>47</sparkle:version>
+            <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### Added
+
+- Added a first-run onboarding flow powered by `OnboardKit 1.0.3` (Welcome, optional SMART Helper setup, preferences, and completion) with a reopen entry under General settings.
+- Added launch gating to silently skip automatic onboarding for existing upgraded users and login-item launches, coordinated window activation policy across Settings and Onboarding windows, and bundled `OnboardKit-LICENSE.txt`.
+
+### Security
+
+- Hardened external physical whole-disk validation for SMART monitoring (fixed `WholeDisk` check, rejected virtual `.dmg` disks, fail-closed on missing partition data, and surfaced probe failures explicitly).
+- Added `PrivacyInfo.xcprivacy` declarations and synchronized `LICENSE` digest metadata.
+
+### Fixed
+
+- Refreshed login-item approval state on app activation, prevented routine helper refreshes from stealing focus, avoided launch-at-login toggle bounce during asynchronous unregister, and preserved the launch-time language baseline for relaunch hints.
+- Added diagnostic logging for disk capacity errors and timestamp output for `smartctl`.
+
+## 安装
+
+1. 打开 DMG，将 `Palmos.app` 拖到 `Applications`。
+2. 移除下载隔离属性：
+
+   ```bash
+   sudo xattr -rd com.apple.quarantine /Applications/Palmos.app
+   ```
+
+> 此版本仅支持 Apple Silicon（arm64）。Intel Mac 无法运行；如旧版本曾安装 SMART Helper，请先按 README 的卸载说明清理。
+
+> 此版本使用 Apple Development 证书签名，未经过 Apple 公证。需要时可在设置中安装 SMART Helper。
+
+]]></description>
+            <enclosure url="https://github.com/slippinstudio/Palmos/releases/download/v0.6.0/Palmos-v0.6.0.dmg" length="7512288" type="application/octet-stream" sparkle:edSignature="KiSs6jLALzVmxsJATNTzN9z+AiOP1cvH/WdUezkGaYA9Rw4ITr/hHFPoGy6cuTv3UEfXqdnWSdpF1bmTX9H6Cw=="/>
+        </item>
+        <item>
             <title>0.5.2</title>
             <pubDate>Sun, 27 Dec 2026 11:11:10 +0000</pubDate>
             <link>https://github.com/slippinstudio/Palmos</link>
@@ -64,6 +102,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: Nva4Z8Htju8I4lzrgOFVMhgeevVXDp1knKdUQJPD9HU70t79/6d5197r2wCZbfbHq0CFxv+oKb8XBOHpdXT3Cw==
-length: 3694
+edSignature: T137SF6uX+pNnd5O3Q+wVk/osW+t70Q7hy8O+jRi5Eio41+EBlp5UntbkkOCg043TTZuIHreqFRNqE5UIzOhCA==
+length: 5985
 -->
