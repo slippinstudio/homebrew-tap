@@ -6,6 +6,38 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Sesame</title>
         <item>
+            <title>0.1.1</title>
+            <pubDate>Wed, 30 Dec 2026 02:04:09 +0000</pubDate>
+            <link>https://github.com/slippinstudio/Sesame</link>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### Changed
+- Upgraded floating panel positioning to a 4-tier anchor strategy (exact caret bounds including WebKit `AXSelectedTextMarkerRange`, compact input field bounds, mouse location fallback, and top-right fallback) with dynamic arrow edge and leading offset alignment.
+- Added smart focus following that tracks application/input changes and display visible-frame updates while pausing on hover or manual drag, and stops following into apps listed in `ignoredBundleIDs`.
+- Moved AX focus probing off the main actor onto a dedicated cancellable serial queue with a `0.15s` messaging timeout, unified initial auto-input eligibility and floating anchor lookup into a single async probe, and added lazy Chromium/Electron accessibility activation with a brief post-activation retry.
+
+### Fixed
+- Tightened editable element detection to reject non-text controls and read-only fields while properly recognizing `AXSecureTextField` via `kAXSubroleAttribute`.
+- Validated caret bounds against the screen visible frame and owning field bounds to reject degenerate zero-origin or off-viewport carets and allow L2 fallback.
+- Enforced target PID consistency and re-checked frontmost/ignored app state and live auto-input config before sending paste, direct keystrokes, or Return; suppressed `autoEnter` when direct input terminates early.
+- Fixed stale follow-probe cancellation/in-flight races, double-rendered arrow flips when resizing from `.none`, refreshed popover shadows on arrow changes, and decoupled test preview dispatch from real code events.
+
+## Installation
+
+1. Open the DMG and drag `Sesame.app` to `Applications`.
+2. Remove the download quarantine attribute if Gatekeeper blocks first launch:
+
+   ```bash
+   sudo xattr -rd com.apple.quarantine /Applications/Sesame.app
+   ```
+
+> This Universal (arm64 + x86_64) build uses an Apple Development signature and is not notarized.
+
+]]></description>
+            <enclosure url="https://github.com/slippinstudio/Sesame/releases/download/v0.1.1/Sesame.0.1.1.dmg" length="6821689" type="application/octet-stream" sparkle:edSignature="2CwLaX3f46hloyCw/dr7q07uro7+vVW+tOocYGQ3rI6m8S0lruyZGAUXoPACdyCv2XlO6WfHtMZsU+k2wR+sDQ=="/>
+        </item>
+        <item>
             <title>0.1.0</title>
             <pubDate>Tue, 29 Dec 2026 13:11:42 +0000</pubDate>
             <link>https://github.com/slippinstudio/Sesame</link>
@@ -67,6 +99,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: bUEe1GkBb1iccQZBTvsbfjmgQ2WHpiiKI+R3dcdZNwfnhIDm+PjlkjFHVSHRK1IqIZIjnS1ZHrbyGZnrvyR+CQ==
-length: 4040
+edSignature: YvSsERYGIAiNod0lALt3i4Jb2YPXsN1a7ExMRx0Un5DnLnF8ZCigbY2cMhVh2fN8kMU0AoXJLBo112jUgnAABg==
+length: 6670
 -->
