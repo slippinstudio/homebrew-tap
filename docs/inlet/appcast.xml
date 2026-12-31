@@ -6,6 +6,38 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Inlet</title>
         <item>
+            <title>0.12.0</title>
+            <pubDate>Thu, 31 Dec 2026 03:14:10 +0000</pubDate>
+            <link>https://github.com/slippinstudio/Inlet</link>
+            <sparkle:version>34</sparkle:version>
+            <sparkle:shortVersionString>0.12.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[### 新增
+
+- 接入 `OnboardKit 1.0.5` 首次使用引导流程（含设置页重开入口），并接入 `GrantKit 1.0.4` 驱动 DNS Helper 与通知权限伴随引导。
+
+### 变更
+
+- 在 DNS Helper 注册或变更期间锁定引导导航与关闭操作，并修复忙碌期间重开引导误关会话且未置前的问题。
+- 移除未使用的辅助功能权限依赖与冗余 entitlements，并统一本地 Debug 无证书 ad-hoc 签名配置。
+
+## 安装
+
+1. 打开 DMG，将 `Inlet.app` 拖到 `Applications`。
+2. 移除下载隔离属性：
+
+   ```bash
+   sudo xattr -rd com.apple.quarantine /Applications/Inlet.app
+   ```
+3. 打开 Inlet，在设置中安装 Helper。
+
+> 此版本使用 Apple Development 证书签名，未经 Apple 公证。
+
+]]></description>
+            <enclosure url="https://github.com/slippinstudio/Inlet/releases/download/v0.12.0/Inlet-0.12.0.dmg" length="7296893" type="application/octet-stream" sparkle:edSignature="6PVmFJqmvBYpQhet4hYfNhsCNrQKLvi/LmIyZMHzvXk1/zR5Q6xmaChFRDWK5tUx2I0lsf0AF2dDTM2YkhL/AQ=="/>
+        </item>
+        <item>
             <title>0.11.1</title>
             <pubDate>Sun, 27 Dec 2026 10:10:12 +0000</pubDate>
             <link>https://github.com/slippinstudio/Inlet</link>
@@ -71,6 +103,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: MwytiMAq6tdllND9Dv51rrxO0CoToHs1e0FlQVoPWjsQCozxpMBZaFVP5ZvwtYoSNOXnzSzS1rHZOB3yZuE6Bw==
-length: 4235
+edSignature: zDmVqN5RXkmaqyAnKRWRRpxqeeALGMwBGSA43IhKj0vodkmXy5A8G2/vmGpY4Bh1jLjQ8XF7iS5aE12fe24ECw==
+length: 5820
 -->
