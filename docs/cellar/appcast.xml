@@ -1,8 +1,43 @@
-<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Cellar</title>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Thu, 31 Dec 2026 03:01:24 +0000</pubDate>
+            <link>https://github.com/slippinstudio/Cellar</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>0.1.0-beta.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[### Changed
+
+- Migrated Full Disk Access side-docked guidance to `GrantKit 1.0.4` and bundled its license and notice files.
+- Migrated first-run onboarding to `OnboardKit 1.0.5` (unified `420×520` full-size content view card, native `.tasks` rows, `isBusy` navigation and close locking, and bundled `OnboardKit-LICENSE.txt`).
+
+### Fixed
+
+- Fixed frameless onboarding intro chrome flash and restored window shadow invalidation on reveal.
+- Hardened the Full Disk Access probe, installer trust chain verification, cask cleanup boundaries, and privacy manifest declarations.
+
+## 安装
+
+1. 打开 DMG，将 `Cellar.app` 拖到 `Applications`。
+2. 移除下载隔离属性：
+
+   ```bash
+   sudo xattr -rd com.apple.quarantine /Applications/Cellar.app
+   ```
+
+> 此版本使用 Apple Development 签名，未经 Apple 公证。
+
+]]></description>
+            <enclosure url="https://github.com/slippinstudio/Cellar/releases/download/v0.1.0-beta.7/Cellar-0.1.0-beta.7.dmg" length="10722909" type="application/octet-stream" sparkle:edSignature="8JI+hbMdMcdsPxQfMGmu6zoGHQ+7vxqqtfdhAlN8u8gH5+pokef8zMu6MW9/GBYP4KuY7bLgKVb+iBKTnKHGBQ=="/>
+        </item>
         <item>
             <title>0.1.0</title>
             <pubDate>Sat, 26 Dec 2026 19:37:44 +0000</pubDate>
@@ -28,10 +63,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 > 此版本使用 Apple Development 签名，未经 Apple 公证。
 
 ]]></description>
-            <enclosure url="https://github.com/slippinstudio/Cellar/releases/download/v0.1.0-beta.6/Cellar-0.1.0-beta.6.dmg" length="9650077" type="application/octet-stream" sparkle:edSignature="oSNEYPozXSHwwu+CB05Z56KV8f9iYKqOR6GPratji4BeLJ4yynlGDzVLLp2WIaoW8BW+fQdf51DEYXgzapAZAA=="></enclosure>
+            <enclosure url="https://github.com/slippinstudio/Cellar/releases/download/v0.1.0-beta.6/Cellar-0.1.0-beta.6.dmg" length="9650077" type="application/octet-stream" sparkle:edSignature="oSNEYPozXSHwwu+CB05Z56KV8f9iYKqOR6GPratji4BeLJ4yynlGDzVLLp2WIaoW8BW+fQdf51DEYXgzapAZAA=="/>
         </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: YFjZeZTBTTddtOJRcKi6G+P+ZsqFfD6o1sQQvr1+s9/2Z50RJC+ktjHj1E7HBlZM+dvagbcCgOX3Fts3XXT9DQ==
-length: 1739
+</rss>
+<!-- sparkle-signatures:
+edSignature: BQcgUOpvom61R8vh3ehDBwgdZWbZgHNJ1VkcKETmeDbpO6QFmJaYK0Cp6QO0yLewkp+7v/t5m8rq16Ovt5TfCg==
+length: 3456
 -->
