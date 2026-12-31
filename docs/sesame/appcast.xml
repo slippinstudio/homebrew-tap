@@ -6,6 +6,33 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Sesame</title>
         <item>
+            <title>0.1.2</title>
+            <pubDate>Thu, 31 Dec 2026 02:39:00 +0000</pubDate>
+            <link>https://github.com/slippinstudio/Sesame</link>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### Changed
+- Upgraded `OnboardKit` from `1.0.3` to `1.0.5` (pinned to exact version `1.0.5`) and migrated permission row icons to the `.system(...)` API.
+
+### Fixed
+- Bundled `GrantKit-LICENSE.txt`, `GrantKit-NOTICE.txt`, and `OnboardKit-LICENSE.txt` into `Contents/Resources/` and added byte-for-byte license checks to the release workflow.
+
+## Installation
+
+1. Open the DMG and drag `Sesame.app` to `Applications`.
+2. Remove the download quarantine attribute if Gatekeeper blocks first launch:
+
+   ```bash
+   sudo xattr -rd com.apple.quarantine /Applications/Sesame.app
+   ```
+
+> This Universal (arm64 + x86_64) build uses an Apple Development signature and is not notarized.
+
+]]></description>
+            <enclosure url="https://github.com/slippinstudio/Sesame/releases/download/v0.1.2/Sesame.0.1.2.dmg" length="6942907" type="application/octet-stream" sparkle:edSignature="NihPf5yT/OAJXIH/QtraliBR7JvJFnVC1PUKSvw4Yb9IspznIvshO6VKARjJVvKI18QofKCFq52Z5OWdqjqhDA=="/>
+        </item>
+        <item>
             <title>0.1.1</title>
             <pubDate>Wed, 30 Dec 2026 02:04:09 +0000</pubDate>
             <link>https://github.com/slippinstudio/Sesame</link>
@@ -99,6 +126,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: YvSsERYGIAiNod0lALt3i4Jb2YPXsN1a7ExMRx0Un5DnLnF8ZCigbY2cMhVh2fN8kMU0AoXJLBo112jUgnAABg==
-length: 6670
+edSignature: 8hpVH/y1Uk2ThOg7AoaaQQ4yh2BrjWpQi0WTB/X6lhtI5vRziMTg6c06qoO6qOtGCvb7sCBJUUi27A76ft/LCA==
+length: 8095
 -->

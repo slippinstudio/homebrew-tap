@@ -1,6 +1,6 @@
 cask "sesame" do
-  version "0.1.1"
-  sha256 "faf8fdfe609c39723683f3b7f1db07a83f2a04c121f1d94046e84bfec554af25"
+  version "0.1.2"
+  sha256 "d30e82ea8dd2483ab49f46df316b1b83fb273c8facfa404683a289bc08a1043a"
 
   url "https://github.com/slippinstudio/Sesame/releases/download/v#{version}/Sesame.#{version}.dmg"
   name "Sesame"
