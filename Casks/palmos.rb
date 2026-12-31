@@ -1,6 +1,6 @@
 cask "palmos" do
-  version "0.6.0"
-  sha256 "e34d7d43e3eaaa2ccc7d5f1e1e576216c2e81e72040a20f70033a29128c1834d"
+  version "0.6.1"
+  sha256 "6f722ae6aff3453b286b71e8fad3a618c7061b45aded5c531e94f0594a05e89e"
 
   url "https://github.com/slippinstudio/Palmos/releases/download/v#{version}/Palmos-v#{version}.dmg"
   name "Palmos"
