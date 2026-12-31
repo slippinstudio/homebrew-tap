@@ -6,6 +6,36 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Alcove</title>
         <item>
+            <title>0.8.0</title>
+            <pubDate>Thu, 31 Dec 2026 02:42:21 +0000</pubDate>
+            <link>https://github.com/slippinstudio/Alcove</link>
+            <sparkle:version>33</sparkle:version>
+            <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[### Added
+
+- 接入 `OnboardKit 1.0.5` 首次使用引导流程与 `GrantKit 1.0.4` 访达自动化权限伴随引导，并随包附带相关许可证与声明文件。
+
+### Changed
+
+- 启用 Hardened Runtime，完善文件夹隐私访问引导与登录项待批准状态处理，并统一本地 Debug 无证书 ad-hoc 签名配置。
+
+## Installation
+
+1. Open the DMG and drag `Alcove.app` to `Applications`.
+2. Remove the download quarantine attribute:
+
+   ```bash
+   sudo xattr -rd com.apple.quarantine /Applications/Alcove.app
+   ```
+
+> This arm64 build uses an Apple Development signature and is not notarized.
+
+]]></description>
+            <enclosure url="https://github.com/slippinstudio/Alcove/releases/download/v0.8.0/Alcove.0.8.0.dmg" length="6427959" type="application/octet-stream" sparkle:edSignature="HNLZ80GGqDKECfdU+ecOeTXtMAALh2JRmEvHkK9AQDNs2RDdiUEEwsu168Mas6PEYBsGAqPPCKN9m54yGaz+Dg=="/>
+        </item>
+        <item>
             <title>0.7.1</title>
             <pubDate>Sun, 27 Dec 2026 10:41:44 +0000</pubDate>
             <link>https://github.com/slippinstudio/Alcove</link>
@@ -71,6 +101,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: EINKKAAsh61XYtten5RAFMdJEObRqLf68M9FwnipaHowLh4BK0GkjbxfB7fiDyc+r1F+p/JbmbYQgFLCPX6zDw==
-length: 4073
+edSignature: vtOQfONzJLlfjq5DAT7wxh7q74MC6GE4pe5Og1YOSm3IqvtMND9fgKLRDuYkKKljGxWrbkvw0SND18dVPx0SCw==
+length: 5515
 -->
