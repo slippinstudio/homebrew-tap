@@ -6,6 +6,29 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Buckle</title>
         <item>
+            <title>0.5.0</title>
+            <pubDate>Thu, 31 Dec 2026 02:41:19 +0000</pubDate>
+            <link>https://github.com/slippinstudio/Buckle</link>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## [0.5.0] - 2026-12-31
+
+### Improved
+- Adopted `GrantKit 1.0.4` and `OnboardKit 1.0.5` for permission guidance and first-run onboarding, including macOS 27.3+ Accessibility support.
+
+### Fixed
+- Removed the Input Monitoring prompt for Dock middle-click quitting. The feature reports an unavailable status if the event filter cannot start.
+- Kept System Events closed during silent permission checks and handled an idle exit when checking automation for Finder moves.
+- Prevented unrequested Automation permissions from showing as denied errors in onboarding, prevented Finder extension refresh flashes, tolerated idle System Events exits during automation guidance polling, and prevented stale async permission callbacks from opening guidance after the host window closes.
+- Added protected-folder usage descriptions for AirDrop and New Text File.
+
+### Security
+- Required signed Finder requests for AirDrop and Open in Terminal.
+]]></description>
+            <enclosure url="https://github.com/slippinstudio/Buckle/releases/download/v0.5.0/Buckle-0.5.0.dmg" length="7732603" type="application/octet-stream" sparkle:edSignature="wV4B4WIiE1nNLuXMt5f9sjkRmC88sFuy99W7P0m17X/e5ZRjkLpjnY6jdyRC4yPUSx35bpQQev9SRMXcUZPKAQ=="/>
+        </item>
+        <item>
             <title>0.4.3</title>
             <pubDate>Sun, 27 Dec 2026 11:09:29 +0000</pubDate>
             <link>https://github.com/slippinstudio/Buckle</link>
@@ -53,6 +76,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: z4H/5O9VQkjKmY/wBIj04W8sRfHcrJpcfvwFgiphRi7agIdWgABrIhDJGs0YlpSpu2jQPmJOlOnA+K0QG+bvBA==
-length: 4425
+edSignature: aJA+PCL2o+l1CAvzyIOpQ8Q86bBtPojYgQZjB3uEwtCEF1L213shaXCF5mAxvGacC1MkqoVYInoMVqhq7RouAA==
+length: 6102
 -->
